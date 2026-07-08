@@ -1,0 +1,34 @@
+# Temporary Flutter/web build artifacts
+.tmp/
+shop/.tmp/
+
+# Build directories
+build/
+shop/build/
+shop/android/build/
+*.apk
+*.aab
+
+# IDE and editor directories
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
